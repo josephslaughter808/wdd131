@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about adult recreational hockey and try the Pucklytics league interest form.">
+  <meta name="author" content="Joseph Slaughter">
+  <title>Join League | Pucklytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/pucklytics.css">
+  <script src="scripts/join.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">PUCK<span>LYTICS</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Schedule</a>
+        <a href="standings.html">Standings</a>
+        <a href="join.html" aria-current="page">Join League</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero"><p class="eyebrow">Get on the ice</p><h1>Join the league</h1><p>Recreational hockey is a chance to stay active, improve your skills and meet other players.</p></section>
+    <section class="panel"><h2>What to expect</h2><p>This example Saturday league is designed for adults of different skill levels. Players should bring appropriate hockey equipment and check their local rink's registration, safety and eligibility requirements before playing.</p><p>New players can ask a league organizer about beginner divisions, fees and available roster spots.</p></section>
+    <section class="panel"><h2>League interest form</h2><p class="note">This is a practice form. Your information stays in this browser session and is not sent or saved. All fields are required.</p>
+      <form id="interest-form">
+        <div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="experience">Experience level</label><select id="experience" name="experience" required><option value="">Choose a level</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+        <div><button type="submit">Submit interest</button></div>
+      </form><p id="confirmation" role="status"></p><noscript><p>Enable JavaScript to use this demonstration form.</p></noscript>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 Pucklytics | WDD 131 | <a href="references.html">References</a></p></footer>
+</body>
+</html>
