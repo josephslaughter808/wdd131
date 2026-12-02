@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find sample Saturday adult hockey fixtures, opponents, game times and rinks with Pucklytics.">
+  <meta name="author" content="Joseph Slaughter">
+  <title>Schedule | Pucklytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/pucklytics.css">
+  <script src="scripts/schedule.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">PUCK<span>LYTICS</span></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Schedule</a>
+        <a href="standings.html">Standings</a>
+        <a href="join.html">Join League</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero"><p class="eyebrow">Adult recreational hockey</p><h1>Find your next game.</h1><p>Pucklytics brings Saturday schedules and league standings together so players can spend less time searching and more time on the ice.</p><a class="button" href="standings.html">View standings</a></section>
+    <section class="panel"><h2>Saturday schedule</h2><p class="note">Sample fixtures for December 2026. These are not real bookings.</p><label for="team">Select your team</label><select id="team"><option>Bison</option></select><p id="game-count" role="status"></p></section>
+    <section class="games" id="games" aria-label="Upcoming games"></section>
+    <noscript><p>Enable JavaScript to view and filter the schedule.</p></noscript>
+    <section class="panel about"><img src="images/pucklytics-logo.webp" alt="Pucklytics logo" width="320" height="320" loading="lazy"><div><h2>More than game day</h2><p>Explore the standings or learn how to get involved in adult recreational hockey.</p><a href="join.html">Explore league interest</a></div></section>
+  </main>
+  <footer><p>&copy; 2026 Pucklytics | WDD 131 | <a href="references.html">References</a></p></footer>
+</body>
+</html>
