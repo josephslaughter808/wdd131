@@ -6,3 +6,5 @@ form.addEventListener("submit", event => {
   confirmation.textContent = `Thanks, ${name}! Your practice form is complete. No information was sent or saved.`;
   form.reset();
 });
+
+form.querySelector('button[type="submit"]').disabled = false;
